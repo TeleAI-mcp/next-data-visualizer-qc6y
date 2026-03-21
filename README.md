@@ -1,2 +1,3 @@
-# next-data-visualizer-qc6y
-Automated issue comment bot repository
+# Next Data Visualizer Qc6Y
+
+Automated issue comment bot repository.
